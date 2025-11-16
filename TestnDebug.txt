@@ -1,0 +1,4 @@
+
+1. From the pervious code of CRUD Application using array, I added file handling.
+2. Initialized file as private static final so, it cannot be modified but can be accessed by every method.
+3. Saved the tasks to file on creating, updating and deleting for persistant storage.
